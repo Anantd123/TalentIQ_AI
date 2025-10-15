@@ -1,19 +1,16 @@
 // backend/models/Resume.js
 const mongoose = require("mongoose");
 
-const resumeSchema = new mongoose.Schema(
-  {
-    candidate: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
-    filePath: { type: String, required: true },
+const resumeSchema = new mongoose.Schema({
+  candidate: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: false },
+  candidateName: { type: String },
+  email: { type: String }, // <--- added: parsed candidate email (if available)
+  filePath: { type: String, required: true },
+  text: String,
+  skills: [String],
+  projects: [String],
+  experienceYears: Number,
+  parsedAt: Date,
+}, { timestamps: true });
 
-    // extracted fields:
-    text: { type: String },      // full extracted resume text
-    skills: [{ type: String }],  // normalized skills array
-    projects: [{ type: String }],// short project descriptions
-    experienceYears: { type: Number, default: 0 }, // approximate years
-    parsedAt: { type: Date },
-  },
-  { timestamps: true }
-);
-
-module.exports = mongoose.model("Resume", resumeSchema);
+module.exports = mongoose.models.Resume || mongoose.model("Resume", resumeSchema);

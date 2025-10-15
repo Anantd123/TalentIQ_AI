@@ -22,11 +22,11 @@ const HRDashboardPage = () => {
               icon="📄"
               title="Job Postings"
               description="Create and manage job listings."
-              link="/jobs"   // ✅ redirect to view jobs
+              link="/job-posting"   // 
             />
             <DashboardCard
               icon="📑"
-              title="Resumes"
+              title="Upload Resumes"
               description="View and review uploaded resumes."
               link="/resume-upload"
             />

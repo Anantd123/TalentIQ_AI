@@ -23,6 +23,14 @@ app.use("/api/candidates", require("./routes/candidateRoutes"));
 app.use("/api/resumes", require("./routes/resumeRoutes"));
 app.use("/api/match", require("./routes/matchRoutes"));
 app.use("/api/dashboard", require("./routes/dashboardRoutes"));
+app.use("/api/email", require("./routes/emailRoutes"));
+app.use("/api/stream", require("./routes/streamRoutes"));
+app.use("/api/dashboard", require("./routes/dashboardRoutes"));
+app.use("/api/email", require("./routes/emailRoutes"));
+app.use("/api/interviews", require("./routes/interviewRoutes"));
+app.use("/api/settings", require("./routes/settingRoutes"));
+
+
 
 // ✅ Test route
 app.get("/api/hello", (req, res) => {

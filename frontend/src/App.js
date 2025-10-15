@@ -11,6 +11,8 @@ import CandidateProfilePage from './pages/CandidateProfilePage';
 import DashboardPage from './pages/DashboardPage';
 import HRDashboardPage from './pages/HRDashboardPage';
 import ViewJobsPage from './pages/ViewJobsPage';
+import ComparePage from "./pages/ComparePage";
+import SettingsPage from './pages/SettingsPage';
 
 import CandidateRiya from './pages/CandidateRiya';
 import CandidateAman from './pages/CandidateAman';
@@ -38,6 +40,8 @@ function App() {
         <Route path="/dashboard" element={<ProtectedRoute><DashboardPage /></ProtectedRoute>} />
 
         <Route path="/candidate-profile" element={<CandidateProfilePage />} />
+        <Route path="/Settings" element={<SettingsPage />} />
+        <Route path="/compare" element={<ComparePage />} />
         <Route path="/candidate-riya" element={<CandidateRiya />} />
         <Route path="/candidate-aman" element={<CandidateAman />} />
         <Route path="/candidate-priya" element={<CandidatePriya />} />
